@@ -1,4 +1,4 @@
-# A Real-Time EMG Hand Gesture Recognition & Prosthetic Digital Twin
+# Real-Time EMG Hand Gesture Recognition & Prosthetic Digital Twin
 
 **Status:** Active Development (Started December 2026)
 
